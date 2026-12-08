@@ -1,6 +1,6 @@
 # `summoners-war-trainer-mod` — Summoners War (v3.2.8 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Summoners War v3.2.8 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Summoners War v3.2.8 (`https://caisse.numaktech.com/r/summoners-war-trainer-mod`)**](https://caisse.numaktech.com/r/summoners-war-trainer-mod)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/summoners_war_trainer_mo.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://caisse.numaktech.com/r/summoners-war-trainer-mod`](https://caisse.numaktech.com/r/summoners-war-trainer-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ summoners-war-trainer-mod/
 ## Search Tags & Related Queries
 
 `summoners war` · `summoners war v1.7.5` · `summoners war windows 11` · `summoners war x64` · `summoners war download` · `summoners war github` · `summoners war 2026` · `summoners war portable` · `summoners war setup` · `summoners war config`
+
+
+---
+### Search Queries & Indexed Tags
+`summoners war cheat` · `summoners war cheats` · `summoners war trainer` · `summoners war hack` · `summoners war esp` · `summoners war aimbot` · `summoners war wallhack` · `summoners war mod menu` · `summoners war mod` · `summoners war script` · `summoners war free download` · `summoners war 2026`
